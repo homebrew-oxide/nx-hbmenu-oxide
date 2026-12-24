@@ -56,7 +56,12 @@ elf2nro target/aarch64-nintendo-switch-freestanding/release/hbmenu hbmenu.nro --
 
 Copy `hbmenu.nro` to the root of the SD card, in place of the file of nx-hbmenu. Keep a copy of the old file.
 
-The menu has run in the [Eden](https://eden-emu.dev/) emulator and not on a real console. Eden has no homebrew loader, so starting a program is untested, and the release build stops there with the same error that nx-hbmenu shows without a loader.
+The menu needs a homebrew loader, such as [nx-hbloader-oxide](https://github.com/homebrew-oxide/nx-hbloader-oxide) or nx-hbloader. Without one, it stops with the same error as nx-hbmenu.
+
+The menu has run in the [Eden](https://eden-emu.dev/) emulator with both loaders, and not on a real console. It starts programs from the list, through a file association and from NetLoader, and comes back when they end. Eden has two limits, also with nx-hbmenu:
+
+- Only the first program after the loader gets controller input. That is the menu, so a started program and the menu that comes back get none.
+- The menu does not come back after a libnx program that drew on the screen.
 
 ## Differences from nx-hbmenu
 
