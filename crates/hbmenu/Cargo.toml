@@ -12,5 +12,15 @@ path = "src/main.rs"
 test = false
 bench = false
 
+[features]
+# Drives the menu from `sdmc:/hbmenu-script.txt` and saves frames, to test without a console.
+test-script = []
+
+[target.'cfg(target_os = "horizon")'.dependencies]
+bytemuck.workspace = true
+hbmenu-core.workspace = true
+nx.workspace = true
+nx-display.workspace = true
+
 [lints]
 workspace = true
