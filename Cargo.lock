@@ -302,7 +302,7 @@ checksum = "3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea"
 [[package]]
 name = "stb-image"
 version = "0.1.0"
-source = "git+https://github.com/homebrew-oxide/nanovg-deko3d-oxide#7b895ec4aa0b1bfc45f1b72c936e45eb38d3f642"
+source = "git+https://github.com/homebrew-oxide/nanovg-deko3d-oxide#361fcee167058e49550f465fee3229917e3b2cb3"
 dependencies = [
  "libm",
 ]
@@ -310,7 +310,7 @@ dependencies = [
 [[package]]
 name = "stb-truetype"
 version = "0.1.0"
-source = "git+https://github.com/homebrew-oxide/nanovg-deko3d-oxide#7b895ec4aa0b1bfc45f1b72c936e45eb38d3f642"
+source = "git+https://github.com/homebrew-oxide/nanovg-deko3d-oxide#361fcee167058e49550f465fee3229917e3b2cb3"
 dependencies = [
  "libm",
  "ttf-parser",
