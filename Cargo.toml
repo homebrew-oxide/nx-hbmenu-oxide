@@ -1,0 +1,39 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "ISC"
+repository = "https://github.com/homebrew-oxide/nx-hbmenu-oxide"
+
+[workspace.dependencies]
+bytemuck = { version = "1", features = ["derive", "extern_crate_alloc", "min_const_generics"] }
+hbmenu-core = { path = "crates/hbmenu-core" }
+libm = "0.2"
+miniz_oxide = { version = "0.8", default-features = false, features = ["with-alloc"] }
+nx = { path = "../libnx-oxide/crates/nx" }
+nx-display = { path = "../libnx-oxide/crates/nx-display" }
+nx-format = { path = "../libnx-oxide/crates/nx-format" }
+stb-image = { path = "../nanovg-deko3d-oxide/crates/stb-image" }
+stb-truetype = { path = "../nanovg-deko3d-oxide/crates/stb-truetype" }
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+undocumented_unsafe_blocks = "warn"
+
+[profile.dev]
+panic = "abort"
+
+[profile.dev.package]
+hbmenu-core.opt-level = 2
+stb-image.opt-level = 2
+stb-truetype.opt-level = 2
+
+[profile.release]
+panic = "abort"
+opt-level = 3
+lto = true

@@ -1,0 +1,13 @@
+nx-hbmenu-oxide is a Rust rewrite of nx-hbmenu.
+
+Upstream: https://github.com/switchbrew/nx-hbmenu
+Based on commit: 6a532bcbd2f2c4580bcd2e2e2f5314be8aa76489
+
+This is an altered version and not the original software. The upstream
+license and copyright notice apply and are kept in LICENSE.
+Copyright 2017-2018 nx-hbmenu Authors
+
+The pictures in assets/ and the program icon are taken unchanged from nx-hbmenu.
+
+No fonts of the console are part of this repository. The program asks the
+system for them while it runs.

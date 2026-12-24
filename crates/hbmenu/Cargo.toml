@@ -1,0 +1,16 @@
+[package]
+name = "hbmenu"
+description = "Homebrew menu for the Nintendo Switch"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "hbmenu"
+path = "src/main.rs"
+test = false
+bench = false
+
+[lints]
+workspace = true

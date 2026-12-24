@@ -1,0 +1,22 @@
+[package]
+name = "hbmenu-core"
+description = "The homebrew menu without the console: its logic and drawing"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+libm.workspace = true
+miniz_oxide.workspace = true
+nx-format.workspace = true
+stb-image.workspace = true
+stb-truetype.workspace = true
+
+[dev-dependencies]
+stb-truetype = { workspace = true, features = ["test-font"] }
+switch-tools = { path = "../../../switch-tools-oxide/crates/switch-tools" }
+
+[lints]
+workspace = true
