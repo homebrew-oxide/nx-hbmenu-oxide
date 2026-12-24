@@ -25,25 +25,20 @@ nx-hbmenu-oxide is the homebrew menu of the Nintendo Switch, a Rust rewrite of [
 You need:
 
 - [rustup](https://rustup.rs/). It reads `rust-toolchain.toml` and installs the nightly toolchain that the project names.
-- `nacptool` and `elf2nro` from the devkitPro package `switch-tools`. The devkitA64 compiler is not needed.
-
-The dependencies are paths, so clone these repositories next to each other:
+- `nacptool` and `elf2nro` from [switch-tools-oxide](https://github.com/homebrew-oxide/switch-tools-oxide). devkitPro is not needed.
 
 ```sh
-# The menu
-git clone https://github.com/homebrew-oxide/nx-hbmenu-oxide
-# The libraries that it uses
-git clone https://github.com/homebrew-oxide/libnx-oxide
-git clone https://github.com/homebrew-oxide/nanovg-deko3d-oxide
-# Only for the tests
-git clone https://github.com/homebrew-oxide/switch-tools-oxide
+# The build tools, into ~/.cargo/bin
+cargo install --locked --git https://github.com/homebrew-oxide/switch-tools-oxide switch-tools
 ```
 
 ## Quick start
 
-Run these in `nx-hbmenu-oxide`:
-
 ```sh
+# Get the menu. Cargo fetches the libraries.
+git clone https://github.com/homebrew-oxide/nx-hbmenu-oxide
+cd nx-hbmenu-oxide
+
 # Build the program
 cargo build-switch --release
 
