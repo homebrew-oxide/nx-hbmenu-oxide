@@ -16,7 +16,7 @@ stb-truetype.workspace = true
 
 [dev-dependencies]
 stb-truetype = { workspace = true, features = ["test-font"] }
-switch-tools = { path = "../../../switch-tools-oxide/crates/switch-tools" }
+switch-tools = { git = "https://github.com/homebrew-oxide/switch-tools-oxide" }
 
 [lints]
 workspace = true

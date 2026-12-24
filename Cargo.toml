@@ -13,11 +13,11 @@ bytemuck = { version = "1", features = ["derive", "extern_crate_alloc", "min_con
 hbmenu-core = { path = "crates/hbmenu-core" }
 libm = "0.2"
 miniz_oxide = { version = "0.8", default-features = false, features = ["with-alloc"] }
-nx = { path = "../libnx-oxide/crates/nx" }
-nx-display = { path = "../libnx-oxide/crates/nx-display" }
-nx-format = { path = "../libnx-oxide/crates/nx-format" }
-stb-image = { path = "../nanovg-deko3d-oxide/crates/stb-image" }
-stb-truetype = { path = "../nanovg-deko3d-oxide/crates/stb-truetype" }
+nx = { git = "https://github.com/homebrew-oxide/libnx-oxide" }
+nx-display = { git = "https://github.com/homebrew-oxide/libnx-oxide" }
+nx-format = { git = "https://github.com/homebrew-oxide/libnx-oxide" }
+stb-image = { git = "https://github.com/homebrew-oxide/nanovg-deko3d-oxide" }
+stb-truetype = { git = "https://github.com/homebrew-oxide/nanovg-deko3d-oxide" }
 
 [workspace.lints.rust]
 unsafe_op_in_unsafe_fn = "deny"

@@ -55,6 +55,7 @@ checksum = "4e7648175b45a9a48536d676f68d918270699102aa8dab5496df06904c914600"
 [[package]]
 name = "cjson"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/switch-tools-oxide#4d46f1c4d2b8d4db65281d3c6e5fc03048a2bfee"
 
 [[package]]
 name = "core_maths"
@@ -162,6 +163,7 @@ checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 [[package]]
 name = "lz4-block"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/switch-tools-oxide#4d46f1c4d2b8d4db65281d3c6e5fc03048a2bfee"
 
 [[package]]
 name = "miniz_oxide"
@@ -185,6 +187,7 @@ dependencies = [
 [[package]]
 name = "nx"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -199,10 +202,12 @@ dependencies = [
 [[package]]
 name = "nx-crypto"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 
 [[package]]
 name = "nx-display"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -214,6 +219,7 @@ dependencies = [
 [[package]]
 name = "nx-format"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bytemuck",
 ]
@@ -221,6 +227,7 @@ dependencies = [
 [[package]]
 name = "nx-nvidia"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -231,6 +238,7 @@ dependencies = [
 [[package]]
 name = "nx-services"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -241,6 +249,7 @@ dependencies = [
 [[package]]
 name = "nx-sf"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "bytemuck",
@@ -249,6 +258,7 @@ dependencies = [
 [[package]]
 name = "nx-sys"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/libnx-oxide#b868bf1e02e711cab7b42e219666236552f15532"
 dependencies = [
  "bitflags",
  "nx-sf",
@@ -292,6 +302,7 @@ checksum = "3a219298ac11a56ea9a6d2120044824d6f01aeb034955e7af7bc16858527deea"
 [[package]]
 name = "stb-image"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/nanovg-deko3d-oxide#7b895ec4aa0b1bfc45f1b72c936e45eb38d3f642"
 dependencies = [
  "libm",
 ]
@@ -299,6 +310,7 @@ dependencies = [
 [[package]]
 name = "stb-truetype"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/nanovg-deko3d-oxide#7b895ec4aa0b1bfc45f1b72c936e45eb38d3f642"
 dependencies = [
  "libm",
  "ttf-parser",
@@ -307,6 +319,7 @@ dependencies = [
 [[package]]
 name = "switch-tools"
 version = "0.1.0"
+source = "git+https://github.com/homebrew-oxide/switch-tools-oxide#4d46f1c4d2b8d4db65281d3c6e5fc03048a2bfee"
 dependencies = [
  "cjson",
  "flate2",
